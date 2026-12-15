@@ -1,0 +1,15 @@
+# CropMyImage (https://cropmyimage.maharashtraboardsolutions.net/)
+
+> 100% client-side HTML5 Canvas image cropping, transparent circle/shape masking, screenshot clipboard paste & redaction, aspect ratio framing, and batch ZIP/PDF studio.
+
+## Core Tools
+- [Crop Image Online Studio](https://cropmyimage.maharashtraboardsolutions.net/): Rectangular crop, social presets, circle shapes, screenshot redaction, and 20-file batch ZIP in 72 languages.
+- [Circle Crop Image Online](https://cropmyimage.maharashtraboardsolutions.net/circle-crop-image/): Round, oval, rounded square, star, heart, and hexagon transparent PNG cropper with Fit Inside scaling and ring borders.
+- [Crop Screenshot Online](https://cropmyimage.maharashtraboardsolutions.net/crop-screenshot/): Ctrl+V clipboard screenshot capture, Pixel Blur and Solid Blackout redaction, Auto-Trim margins, and Copy PNG.
+- [Aspect Ratio Cropper](https://cropmyimage.maharashtraboardsolutions.net/aspect-ratio-cropper/): Locked 1:1, 16:9, 4:3, 3:2, 4:5, 9:16 ratios, No-Crop square padding, YouTube, Instagram, WhatsApp DP, and 300 DPI passport presets.
+- [Bulk Crop Images to ZIP](https://cropmyimage.maharashtraboardsolutions.net/bulk-crop-images/): Batch crop up to 20 images locally into one ZIP archive or combined multi-page PDF.
+
+## Trust & Legal
+- Creator: Akshay Pimple (https://akshaypimple8805.github.io/)
+- Contact: marathijosh143@gmail.com
+- Privacy: Zero server image uploads; all pixel processing runs locally inside browser memory.

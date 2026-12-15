@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="cropEm" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#065f46"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#cropEm)"/>
+  <path d="M20 13V41C20 42.6569 21.3431 44 23 44H51" stroke="#ffffff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M13 20H41C42.6569 20 44 21.3431 44 23V51" stroke="#d1fae5" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="32" r="6.5" stroke="#fbbf24" stroke-width="3"/>
+  <rect x="17" y="17" width="6" height="6" rx="1.5" fill="#fbbf24"/>
+  <rect x="41" y="41" width="6" height="6" rx="1.5" fill="#fbbf24"/>
+</svg>
