@@ -1,9 +1,9 @@
-const CACHE_NAME = "cropmyimage-41a14262";
+const CACHE_NAME = "cropmyimage-efac4f5d";
 const PRECACHE = [
   "/",
-  "/styles.css?v=41a14262",
-  "/js/crop-engine.js?v=41a14262",
-  "/js/crop-ui.js?v=41a14262",
+  "/styles.css?v=efac4f5d",
+  "/js/crop-engine.js?v=efac4f5d",
+  "/js/crop-ui.js?v=efac4f5d",
   "/manifest.webmanifest"
 ];
 

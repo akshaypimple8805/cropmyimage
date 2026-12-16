@@ -595,6 +595,7 @@
       }
 
       if (dropThumbs) {
+        dropThumbs.hidden = !hasFiles;
         dropThumbs.innerHTML = '';
         state.items.forEach(function (it, idx) {
           var pill = document.createElement('div');
