@@ -11,5 +11,5 @@
 
 ## Trust & Legal
 - Creator: Akshay Pimple (https://akshaypimple8805.github.io/)
-- Contact: marathijosh143@gmail.com
+- Contact: kpimple234+crop@gmail.com
 - Privacy: Zero server image uploads; all pixel processing runs locally inside browser memory.

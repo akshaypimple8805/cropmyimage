@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 BASE = "https://cropmyimage.maharashtraboardsolutions.net"
 BRAND_NAME = "CropMyImage"
-CONTACT_EMAIL = "marathijosh143@gmail.com"
+CONTACT_EMAIL = "kpimple234+crop@gmail.com"
 ADSENSE_PUB = "pub-9331729140178091"
 GSC_META = "oMStCj0zk7dWoqtt4HiTJuTRxqi1zZ3og45bGlebfhA"
 LAST_UPDATED = "December 15, 2026"
