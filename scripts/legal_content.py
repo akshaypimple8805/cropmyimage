@@ -14,7 +14,7 @@ ABOUT_HTML = """
     <p><strong>Execution Model:</strong> 100% Client-Side HTML5 Canvas 2D</p>
     <p><strong>Max Batch Queue:</strong> 20 files per ZIP or PDF run</p>
     <p><strong>Supported Masks:</strong> Rect, Circle, Oval, Rounded, Star, Heart, Hexagon</p>
-    <p><strong>Corrections SLA:</strong> 24 to 48 hours via kpimple234+crop@gmail.com</p>
+    <p><strong>Corrections SLA:</strong> 24 to 48 hours via marathijosh143@gmail.com</p>
   </div>
 </section>
 
@@ -55,7 +55,7 @@ ABOUT_HTML = """
 CONTACT_HTML = """
 <section class="legal-panel">
   <h1>Contact CropMyImage Support</h1>
-  <p>Have a bug report about circle alpha transparency, Safari clipboard paste, preset dimensions, or a feature request for the crop studio? Reach us worldwide at <strong>kpimple234+crop@gmail.com</strong>. We respond within <strong>24 to 48 hours</strong> globally.</p>
+  <p>Have a bug report about circle alpha transparency, Safari clipboard paste, preset dimensions, or a feature request for the crop studio? Reach us worldwide at <strong>marathijosh143@gmail.com</strong>. We respond within <strong>24 to 48 hours</strong> globally.</p>
   <p><strong>Last updated:</strong> December 15, 2026</p>
 </section>
 
@@ -69,7 +69,7 @@ CONTACT_HTML = """
       <li><strong>Device &amp; Browser:</strong> Example: iPhone 16 Safari, Android Chrome, Windows 11 Edge, or macOS Chrome.</li>
       <li><strong>Export Target:</strong> Format selected (PNG, JPG, WebP, AVIF, PDF) and any console or download symptom.</li>
     </ul>
-    <p><strong>Direct Email:</strong> <a href="mailto:kpimple234+crop@gmail.com">kpimple234+crop@gmail.com</a></p>
+    <p><strong>Direct Email:</strong> <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a></p>
     <button id="btn-copy-email" class="btn-secondary" type="button">Copy Support Email</button>
     <p id="copy-email-status" aria-live="polite" style="margin-top:8px;font-size:0.86rem;color:var(--accent);"></p>
   </section>
@@ -141,7 +141,7 @@ PRIVACY_HTML = """
   </div>
   <div class="bento-card">
     <h2>COPPA Children's Privacy</h2>
-    <p>CropMyImage is not directed to children under age 13 and does not knowingly collect personal information from children under 13. Parents or guardians may contact <a href="mailto:kpimple234+crop@gmail.com">kpimple234+crop@gmail.com</a> for questions.</p>
+    <p>CropMyImage is not directed to children under age 13 and does not knowingly collect personal information from children under 13. Parents or guardians may contact <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> for questions.</p>
   </div>
 </section>
 """
@@ -202,7 +202,7 @@ TERMS_HTML = """
   <h2>Intellectual Property, Liability &amp; Governing Law</h2>
   <p><strong>Your Image Ownership:</strong> You retain 100% ownership and copyright over every photograph, screenshot, and exported image processed inside CropMyImage. Because processing occurs locally in your browser, we assert zero license or claim over your files.</p>
   <p><strong>Limitation of Liability:</strong> To the maximum extent permitted by law, CropMyImage and its creator (<a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a>) shall not be liable for any indirect, incidental, or consequential damages, data loss, or rejected third-party portal submissions resulting from use of the tool.</p>
-  <p><strong>Governing Law:</strong> These Terms &amp; Conditions are governed by and construed in accordance with the <strong>laws of India</strong>, without regard to conflict-of-law principles. Questions may be directed to <a href="mailto:kpimple234+crop@gmail.com">kpimple234+crop@gmail.com</a>.</p>
+  <p><strong>Governing Law:</strong> These Terms &amp; Conditions are governed by and construed in accordance with the <strong>laws of India</strong>, without regard to conflict-of-law principles. Questions may be directed to <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>.</p>
 </section>
 """
 
@@ -216,7 +216,7 @@ LEGAL_PAGES = {
     "contact": {
         "slug": "contact",
         "title": "Contact CropMyImage: Worldwide Support & Bug Reports",
-        "description": "Contact CropMyImage support at kpimple234+crop@gmail.com for bug reports, aspect ratio preset requests, or translation feedback within 24 to 48 hours.",
+        "description": "Contact CropMyImage support at marathijosh143@gmail.com for bug reports, aspect ratio preset requests, or translation feedback within 24 to 48 hours.",
         "body": CONTACT_HTML,
     },
     "privacy-policy": {
